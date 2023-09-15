@@ -4,6 +4,6 @@
 || This includes useful information regarding the Fundamentals of SMS, as well as how the Service and Connections work. It even includes a little bit of information on MMS. |
 |2| [How to Build an SMS Service, by Schwartz, Jordan. O'Reilly Media, Inc, 2007.](https://learning-oreilly-com.cobalt.champlain.edu/library/view/how-to-build/9780596515133/) |
 || Dives in to SMS Fundamentals while also exploring the creation of a custom SMS Service. | 
-
-
+|3| [Short Message Service (SMS) The Creation of Personal Global Text Messaging, by Hillebrand, Friedhelm. John Wiley & Sons, Inc, 2010.](https://ebookcentral-proquest-com.cobalt.champlain.edu/lib/champlain/reader.action?docID=480469) |
+|| This is quite possibly one of the most perfect resources. This book is written by the creator of SMS, Friedhelm Hillebrand. This book goes into vast detail explaining the creation of SMS and how it operates at a protocol and packet level. |
 
