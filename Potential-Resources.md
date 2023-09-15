@@ -8,4 +8,4 @@
 
 SMS Messaging Applications, by Pero, Nicola. O'Reilly Media, Inc, 2009.
 
-[https://www.oreilly.com/library/view/sms-messaging-applications/9780596801625/](test)
+[https://www.oreilly.com/library/view/sms-messaging-applications/9780596801625/](testing test)
