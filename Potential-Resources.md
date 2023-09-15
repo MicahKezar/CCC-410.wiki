@@ -6,4 +6,5 @@
 || Dives in to SMS Fundamentals while also exploring the creation of a custom SMS Service. | 
 |3| [Short Message Service (SMS) The Creation of Personal Global Text Messaging, by Hillebrand, Friedhelm. John Wiley & Sons, Inc, 2010.](https://ebookcentral-proquest-com.cobalt.champlain.edu/lib/champlain/reader.action?docID=480469) |
 || This is quite possibly one of the most perfect resources. This book is written by the creator of SMS, Friedhelm Hillebrand. This book goes into vast detail explaining the creation of SMS and how it operates at a protocol and packet level. |
+|4| [MMS: Technologies, Usage, and Business Models, by Ralph, Daniel, and Graham, Paul, John Wiley & Sons, Inc, 2003.](https://ebookcentral-proquest-com.cobalt.champlain.edu/lib/champlain/reader.action?docID=219754) |
 
