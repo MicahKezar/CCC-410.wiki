@@ -6,7 +6,7 @@ For this project we aim to develop a bespoke communication protocol inspired by 
 ## Objectives
 Our objectives for this project can be broken down into several categories.
 
-### Research and Analysis:
+### Research and Analysis
 * Conduct a thorough analysis of the existing SMS protocol, its vulnerabilities, and potential security enhancements.
 * Review encryption standards to determine the best encryption methods for SMS integration.
 
