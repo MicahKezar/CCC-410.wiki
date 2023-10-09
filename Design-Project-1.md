@@ -19,8 +19,8 @@ Our objectives for this project can be broken down into several categories.
 * Conduct comprehensive testing with custom built Software Defined Radios (SDRs) to validate the effectiveness of the encryption, ensuring confidentiality and integrity of the transmitted messages.
 
 ### Privacy and Compliance
-* Address privacy concerns and compliance requirements by developing a privacy policy and ensuring adherence to relevant data protection regulations.
-* Ensure the Radio Testing of the project remains Compliant by FCC and FTC laws
+* Address privacy concerns and compliance requirements by developing a privacy policy and ensuring adherence to relevant data protection regulations (FCC and FTC compliancy).
+
 
 ### Finalized Documentation
 * Create comprehensive documentation and educational resources to guide users on implementing and utilizing the encrypted SMS protocol effectively and securely.
