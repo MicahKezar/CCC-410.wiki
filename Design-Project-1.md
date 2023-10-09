@@ -4,7 +4,7 @@
 ## Deliverable Statement
 For this project we aim to develop a bespoke communication protocol inspired by SMS (Short Message Service), incorporating robust encryption mechanisms to enhance data security and privacy during message transmission. This custom protocol will prioritize user privacy and data integrity while maintaining the ease of use and ubiquitous nature associated with traditional SMS.
 ## Objectives
-
+* Execute 
 ## References
 | | Citations |
 |-|-----------|
