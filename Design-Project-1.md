@@ -1,5 +1,5 @@
 # Design Project 1
-
+SMSS: A secure SMS protocol
 ## Deliverable Statement
 
 ## Objectives
