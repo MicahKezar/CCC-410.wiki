@@ -1,7 +1,7 @@
 # Design Project 1
 
-# Deliverable Statement
+## Deliverable Statement
 
-# Objectives
+## Objectives
 
-# References
+## References
