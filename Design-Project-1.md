@@ -1,8 +1,6 @@
-# Design Project 1
-![iSMSS   MMSS](https://github.com/MicahKezar/CCC-410/assets/71033480/7a2ed8dc-e924-4965-b4ec-8d0b71e56ced)  
+# Design Project 1: SMSS: A secure SMS protocol
+![SMSS   MMSS](https://github.com/MicahKezar/CCC-410/assets/71033480/7a2ed8dc-e924-4965-b4ec-8d0b71e56ced)  
 [SMSS & MMSS.pdf](https://github.com/MicahKezar/CCC-410/files/12849261/SMSS.MMSS.pdf)
-
-SMSS: A secure SMS protocol
 ## Deliverable Statement
 
 ## Objectives
