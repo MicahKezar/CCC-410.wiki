@@ -2,7 +2,7 @@
 ![SMSS   MMSS](https://github.com/MicahKezar/CCC-410/assets/71033480/7a2ed8dc-e924-4965-b4ec-8d0b71e56ced)  
 [SMSS & MMSS.pdf](https://github.com/MicahKezar/CCC-410/files/12849261/SMSS.MMSS.pdf)
 ## Deliverable Statement
-The design project aims to develop a bespoke communication protocol inspired by SMS (Short Message Service), incorporating robust encryption mechanisms to enhance data security and privacy during message transmission. This custom protocol will prioritize user privacy and data integrity while maintaining the ease of use and ubiquitous nature associated with traditional SMS.
+For this project we aim to develop a bespoke communication protocol inspired by SMS (Short Message Service), incorporating robust encryption mechanisms to enhance data security and privacy during message transmission. This custom protocol will prioritize user privacy and data integrity while maintaining the ease of use and ubiquitous nature associated with traditional SMS.
 ## Objectives
 
 ## References
