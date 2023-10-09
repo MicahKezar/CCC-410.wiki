@@ -10,4 +10,18 @@
 || This source shows the creation and operation of MMS and how it was built off the same technology as SMS. |
 |5| [Understanding TCP/IP : a clear and comprehensive guide to TCP/IP protocols, by Dostalek, Libor & Kabelova, Alena. Packt Publishing, 2006.](https://learning-oreilly-com.cobalt.champlain.edu/library/view/understanding-tcp-ip/9781904811718/pr01.html) |
 || SMS is TCP based, so having a well documented guide to how TCP works should be very beneficial when trying to build off the SMS protocol. |
+  
+**Additional Resources:**  
+| # | Citation | Notes |  
+| - | ------------- | --- |  
+| 1 | [SMS Security: An Asymmetric Encryption Approach](https://ieeexplore.ieee.org/abstract/document/5628740)  | IEEE Xplore |  
+| 2 | [The survey of various techniques & algorithms for SMS security](https://ieeexplore.ieee.org/abstract/document/7192943)  | IEEE Xplore |  
+| 3 | [SMS: The Short Messaging Service](https://ieeexplore.ieee.org/abstract/document/4404822)  | IEEE Xplore |  
+| 4 | [Mobile device security](https://dl.acm.org/doi/abs/10.1145/1059524.1059545) | ACM Digital Library |  
+| 5 | [SMS Encryption using AES Algorithm on Android](https://www.researchgate.net/profile/Ar-Reddy/post/What_are_the_encryption_schemes_used_in_SMS/attachment/59d64587c49f478072eade58/AS%3A273825676103681%401442296536278/download/SMS+Encryption+using+AES.pdf)  | PDF|  
+| 6 | [SMS OTP Security (SOS): Hardening SMS-Based Two Factor Authentication](https://dl.acm.org/doi/abs/10.1145/3488932.3497756) | ACM Digital Library |  
+| 7 | [SMS and MMS Interworking in Mobile Networks](https://books.google.com/books?hl=en&lr=&id=P0xs_9NSIy8C&oi=fnd&pg=PR13&dq=sms+vs+mms&ots=NecGiF0Oz0&sig=G7VnvdTIVUSR7LpFR0A5LGgFuqI#v=onepage&q&f=false) | Google Books |  
+| 8 | [Mobile messaging technolgies and services: SMS, EMS and MMS](https://d1.amobbs.com/bbs_upload782111/files_48/ourdev_698166GIQCOU.pdf)  | PDF |  
+| 9 | [Adoption of the mobile Internet: An empirical study of multimedia message service (MMS)](https://www.sciencedirect.com/science/article/abs/pii/S0305048306000594) | ScienceDirect|  
+| 10 | [Multiple layer text security using variable block size cryptography and image steganography](https://ieeexplore.ieee.org/abstract/document/7977303) | IEEE Xplore |  
 
