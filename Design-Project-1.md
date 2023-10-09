@@ -4,7 +4,27 @@
 ## Deliverable Statement
 For this project we aim to develop a bespoke communication protocol inspired by SMS (Short Message Service), incorporating robust encryption mechanisms to enhance data security and privacy during message transmission. This custom protocol will prioritize user privacy and data integrity while maintaining the ease of use and ubiquitous nature associated with traditional SMS.
 ## Objectives
-* Execute 
+Our objectives for this project can be broken down into several categories.
+
+### Research and Analysis:
+* Conduct a thorough analysis of the existing SMS protocol, its vulnerabilities, and potential security enhancements.
+* Review encryption standards to determine the best encryption methods for SMS integration.
+
+### Encryption
+* Define a strategy to seamlessly integrate encryption strategies with the SMS infrastructure, ensuring end-to-end encryption. 
+* Explore encryption algorithms and mechanisms to protect message bodies during transmission. 
+
+### Prototyping and Testing
+* Develop a functional prototype of the custom SMS-based protocol with integrated encryption features.
+* Conduct comprehensive testing with custom built Software Defined Radios (SDRs) to validate the effectiveness of the encryption, ensuring confidentiality and integrity of the transmitted messages.
+
+### Privacy and Compliance
+* Address privacy concerns and compliance requirements by developing a privacy policy and ensuring adherence to relevant data protection regulations.
+* Ensure the Radio Testing of the project remains Compliant by FCC and FTC laws
+
+### Finalized Documentation
+* Create comprehensive documentation and educational resources to guide users on implementing and utilizing the encrypted SMS protocol effectively and securely.
+
 ## References
 | | Citations |
 |-|-----------|
