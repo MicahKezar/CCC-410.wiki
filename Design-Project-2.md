@@ -1,1 +1,2 @@
 # Cellular Security - 1 Credit Course
+Cellular Security is a course designed to provide a comprehensive understanding of the modern cellular framework, the security measures, encryption techniques, cellular protocols, and radio transmission systems employed in modern cellular networks. Students will learn the importance of securing mobile communications, as well as the legal and ethical implications related to cellular security.
