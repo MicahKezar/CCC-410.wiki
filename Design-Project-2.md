@@ -14,6 +14,7 @@ This week will focus on the basic understanding of RF principles, including freq
 - Cellular
 - Microwaves and other household items
 ### Module 2 - Cellular Network Protocols
+This week will focus on the specific protocols used in cellular network architectures, such as GSM, CDMA, LTE, 5G, etc. We will also look how these protocols directly interact with the RF principles. 
 ### Module 3 - Encryption and Authentication 
 ### Module 4 - Trends in Cellular Communication
 This is a week where we look at how SMS and other cellular protocols are being used in the real world. What are the current trends around SMS? What have tech companies like Apple and Facebook done with iMessage and WhatsApp with their own version of secure messaging.
