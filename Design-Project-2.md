@@ -10,11 +10,11 @@ Cellular Security is a course designed to provide a comprehensive understanding 
 This week will focus on the basic understanding of RF principles, including frequency, wavelength, etc. This will cover the basics on how RF signals are transmitted and received to transfer data. Which frequency ranges are used for what?
 - Police and emergency response frequencies
 - Medical device frequencies
-- Wifi (802.11) frequences
+- Wifi (802.11) frequencies
 - Cellular
 - Microwaves and other household items
 ### Module 2 - Cellular Network Protocols
-This week will focus on the specific protocols used in cellular network architectures. 
+This week will focus on the specific protocols used in cellular network architectures. We will also look into the evolution of cellular data protocols from 1G to 5G.
 Examples: 
 - GSM 
 - CDMA 
