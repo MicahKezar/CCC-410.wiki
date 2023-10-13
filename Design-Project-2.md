@@ -29,7 +29,13 @@ This is a week where we look at how SMS and other cellular protocols are being u
 - iMessage and WhatsApp (and secure messaging apps)
 - 
 ### Module 5 - Threats and Vulnerabilities
+This week we look at history of attacks related to SMS and cellular protocols. How have text messaging, cellular protocols, and RF been involved in cyber attacks. 
+- SMS Phishing
+- SS7 Vulnerabilities
+- SIM Swapping
+- Network Jamming
+- Unencrypted SMS eavesdropping
 ### Module 6 - Legal and Ethical Aspects
-### Module 7 - 
+### Module 7 - RFID
 ### Module 8 - 
 
