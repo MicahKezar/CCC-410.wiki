@@ -20,6 +20,7 @@ Examples:
 - CDMA 
 - LTE 
 - 5G
+
 We will also look how these protocols directly interact with the RF principles. 
 ### Module 3 - Encryption and Authentication 
 ### Module 4 - Trends in Cellular Communication
