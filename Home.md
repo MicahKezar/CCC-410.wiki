@@ -3,3 +3,4 @@ This is where I will include a lot of information once I start formulating a cle
 
 * [[ Potential Resources ]]
 * [[ Design Project 1 ]]
+* [[ Design Project 2 ]]
