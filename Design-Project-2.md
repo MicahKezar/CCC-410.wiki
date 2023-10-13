@@ -23,7 +23,7 @@ Examples:
 
 We will also look how these protocols directly interact with the RF principles. 
 ### Module 3 - Encryption and Authentication 
-This week we will dive into encryption algorithms and cryptographic protocols used to secure cellular communications. The next week we will see how these encryption algorithms are actually put to use in the real world.
+This week we will dive into encryption algorithms and cryptographic protocols used to secure cellular communications. We will also touch on how encryption contribues to the Confidentiality and Integrity within cellular networks. The next week we will see how these encryption algorithms are actually put to use in the real world.
 ### Module 4 - Trends in Cellular Communication
 This is a week where we look at how SMS and other cellular protocols are being used in the real world. What are the current trends around SMS? What have tech companies like Apple and Facebook done with iMessage and WhatsApp with their own version of secure messaging.
 - iMessage and WhatsApp (and secure messaging apps)
