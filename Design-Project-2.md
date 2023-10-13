@@ -27,7 +27,7 @@ This week we will dive into encryption algorithms and cryptographic protocols us
 ### Module 4 - Trends in Cellular Communication
 This is a week where we look at how SMS and other cellular protocols are being used in the real world. What are the current trends around SMS? What have tech companies like Apple and Facebook done with iMessage and WhatsApp with their own version of secure messaging.
 - iMessage and WhatsApp (and secure messaging apps)
-- 
+- RCS
 ### Module 5 - Threats and Vulnerabilities
 This week we look at history of attacks related to SMS and cellular protocols. How have text messaging, cellular protocols, and RF been involved in cyber attacks. We will look into how certain types of attacks work, and ways to protect against them.
 - SMS Phishing
