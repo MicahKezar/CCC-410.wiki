@@ -47,5 +47,3 @@ Lastly, we can use examples of cases that relate to the Legal issues with Cellul
 This week we can talk about different RFID protocols. We will look into how the RF in RFID works, and the frequency(s) that RFID use. It will also be interesting to look into the different RFID protocols and the way that they transfer data and store data. Good opportunity to do a demo with RFID cloning (would need permission from the school). Here are some RFID models that we could dive deeper into.
 - HID H10301
 - HIDPRox
-### Module 8 - 
-
