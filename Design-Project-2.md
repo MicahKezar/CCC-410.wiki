@@ -16,9 +16,10 @@ This week will focus on the basic understanding of RF principles, including freq
 ### Module 2 - Cellular Network Protocols
 This week will focus on the specific protocols used in cellular network architectures. 
 Examples: 
-- GSM 
-- CDMA 
-- LTE 
+- GSM (2G)
+- CDMA (2G)
+- UMTS (3G)
+- LTE (4G)
 - 5G
 
 We will also look how these protocols directly interact with the RF principles. 
