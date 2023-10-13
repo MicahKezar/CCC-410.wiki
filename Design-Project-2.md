@@ -25,6 +25,8 @@ We will also look how these protocols directly interact with the RF principles.
 ### Module 3 - Encryption and Authentication 
 ### Module 4 - Trends in Cellular Communication
 This is a week where we look at how SMS and other cellular protocols are being used in the real world. What are the current trends around SMS? What have tech companies like Apple and Facebook done with iMessage and WhatsApp with their own version of secure messaging.
+- iMessage and WhatsApp (and secure messaging apps)
+- 
 ### Module 5 - Threats and Vulnerabilities
 ### Module 6 - Legal and Ethical Aspects
 ### Module 7 - 
