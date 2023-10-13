@@ -5,7 +5,12 @@ Our second idea is to build a 1 credit course on cellular security. We want to r
 Cellular Security is a course designed to provide a comprehensive understanding of the modern cellular framework, the security measures, encryption techniques, cellular protocols, and radio transmission systems employed in modern cellular networks. Students will learn the importance of securing mobile communications, as well as the legal and ethical implications related to cellular security.
 ***
 ### Module 1 - RF and Cellular Basics
-This week will focus on the basic understanding of RF principles, including frequency, wavelength, etc. This will cover the basics on how RF signals are transmitted and received to transfer data.
+This week will focus on the basic understanding of RF principles, including frequency, wavelength, etc. This will cover the basics on how RF signals are transmitted and received to transfer data. Which frequency ranges are used for what?
+- Police and emergency response frequencies
+- Medical device frequencies
+- Wifi (802.11) frequences
+- Cellular
+- Microwaves and other household items
 ### Module 2 - Cellular Network Protocols
 ### Module 3 - Encryption and Authentication 
 ### Module 4 - Trends in Cellular Communication
