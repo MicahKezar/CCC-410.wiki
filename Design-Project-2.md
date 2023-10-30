@@ -11,8 +11,11 @@ This week will focus on the basic understanding of RF principles, including freq
 - Police and emergency response frequencies
 - Medical device frequencies
 - Wifi (802.11) frequencies
+- Bluetooth
 - Cellular
 - Microwaves and other household items
+- Cabling and how physical cables use RF
+- Radio (AM and FM)
 ### Module 2 - Cellular Network Protocols
 This week will focus on the specific protocols used in cellular network architectures. We will also look into the evolution of cellular data protocols from 1G to 5G.
 Examples: 
