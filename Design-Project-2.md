@@ -1,4 +1,7 @@
 # Cellular Security - 1 Credit Course
+## Class Title
+Radio Frequency Security
+***
 Our second idea is to build a 1 credit course on cellular security. We want to research the protocols associated with cellular message transmission, the ways in which security has been implemented. We also place a strong emphasis on exploring the ethical dimensions surrounding particular cases related to cellular networks and security. 
 
 [Here](https://github.com/users/MicahKezar/projects/3) is the link to our project board  
