@@ -35,7 +35,15 @@ Lecture on above content, talking specifically about the basics of RF: how it wo
 Week 1 Assignments:
 - Brief quiz on the RF basics
 - Discussion post
-### Module 2 - Cellular Network Protocols & Vulnerabilities Associated with Cell Phones/Networks
+
+### Module 2 - Legal and Ethical Aspects
+This week we can focus on a lot of the Legality surrounding Information Transmission and Reception, Radio Frequency Laws, and the Fourth Amendment. There are various legal standards that you must be compliant with. Examples such as:
+- The FCC
+- The FTC
+- The CTIA 
+- The TCPA
+
+### Module 3 - Cellular Network Protocols & Vulnerabilities Associated with Cell Phones/Networks
 This week will focus on the specific protocols used in cellular network architectures. We will also look into the evolution of cellular data protocols from 1G to 5G. Then we will look at history of attacks related to SMS and cellular protocols. How have text messaging, cellular protocols, and RF been involved in cyber attacks. We will look into how certain types of attacks work, and ways to protect against them.  
 Cellphone Network Examples:  
 - GSM 
@@ -60,13 +68,6 @@ This week we will dive into encryption algorithms and cryptographic protocols us
 This is a week where we look at how SMS and other cellular protocols are being used in the real world. What are the current trends around SMS? What have tech companies like Apple and Facebook done with iMessage and WhatsApp with their own version of secure messaging.
 - iMessage and WhatsApp (and secure messaging apps)
 - RCS
-
-### Module 6 - Legal and Ethical Aspects
-This week we can focus on a lot of the Legality surrounding Information Transmission and Reception, Radio Frequency Laws, and the Fourth Amendment. There are various legal standards that you must be compliant with. Examples such as:
-- The FCC
-- The FTC
-- The CTIA 
-- The TCPA
 
 Lastly, we can use examples of cases that relate to the Legal issues with Cellular Transmission, such as the case of Edward Snowden. 
 ### Module 7 - RFID
