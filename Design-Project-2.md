@@ -16,34 +16,44 @@ Radio Frequency Security is a five week one credit section of SEC300 that touche
 This week will focus on the basic understanding of RF principles, including frequency, wavelength, etc. This will cover the basics on how RF signals are transmitted and received to transfer data. Which frequency ranges are used for what?
 - Police and emergency response frequencies
 - Medical device frequencies
-- Wifi (802.11) frequencies
+- Wi-Fi (802.11) frequencies
 - Bluetooth
 - Cellular
 - Microwaves and other household items
 - Cabling and how physical cables use RF
 - Radio (AM and FM)
-### Module 2 - Cellular Network Protocols
-This week will focus on the specific protocols used in cellular network architectures. We will also look into the evolution of cellular data protocols from 1G to 5G.
-Examples: 
+  
+Lecture on above content, talking specifically about the basics of RF: how it works, images showing how it works, what frequencies are used for different devices (shown above).
+
+Week 1 Assignments:
+- Brief quiz on the RF basics
+- Discussion post
+### Module 2 - Cellular Network Protocols & Vulnerabilities Associated with Cell Phones/Networks
+This week will focus on the specific protocols used in cellular network architectures. We will also look into the evolution of cellular data protocols from 1G to 5G. Then we will look at history of attacks related to SMS and cellular protocols. How have text messaging, cellular protocols, and RF been involved in cyber attacks. We will look into how certain types of attacks work, and ways to protect against them.
+Cellphone Network Examples:  
 - GSM 
 - CDMA 
 - LTE 
 - 5G
-
-We will also look how these protocols directly interact with the RF principles. 
-### Module 3 - Encryption and Authentication 
-This week we will dive into encryption algorithms and cryptographic protocols used to secure cellular communications. We will also touch on how encryption contribues to the Confidentiality and Integrity within cellular networks. The next week we will see how these encryption algorithms are actually put to use in the real world.
-### Module 4 - Trends in Cellular Communication
-This is a week where we look at how SMS and other cellular protocols are being used in the real world. What are the current trends around SMS? What have tech companies like Apple and Facebook done with iMessage and WhatsApp with their own version of secure messaging.
-- iMessage and WhatsApp (and secure messaging apps)
-- RCS
-### Module 5 - Threats and Vulnerabilities
-This week we look at history of attacks related to SMS and cellular protocols. How have text messaging, cellular protocols, and RF been involved in cyber attacks. We will look into how certain types of attacks work, and ways to protect against them.
+  
+Attack/Vulnerabilities:  
 - SMS Phishing
 - SS7 Vulnerabilities
 - SIM Swapping
 - Network Jamming
 - Unencrypted SMS eavesdropping
+
+We will also look how these protocols directly interact with the RF principles.  
+Week 2 Assignments:  
+- Quiz on differences in cellular protocols  
+- Discussion post (pick a vulnerability/attack and write about it)  
+### Module 3 - Encryption and Authentication 
+This week we will dive into encryption algorithms and cryptographic protocols used to secure cellular communications. We will also touch on how encryption contributes to the Confidentiality and Integrity within cellular networks. The next week we will see how these encryption algorithms are actually put to use in the real world.
+### Module 4 - Trends in Cellular Communication
+This is a week where we look at how SMS and other cellular protocols are being used in the real world. What are the current trends around SMS? What have tech companies like Apple and Facebook done with iMessage and WhatsApp with their own version of secure messaging.
+- iMessage and WhatsApp (and secure messaging apps)
+- RCS
+
 ### Module 6 - Legal and Ethical Aspects
 This week we can focus on a lot of the Legality surrounding Information Transmission and Reception, Radio Frequency Laws, and the Fourth Amendment. There are various legal standards that you must be compliant with. Examples such as:
 - The FCC
