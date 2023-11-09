@@ -30,6 +30,10 @@ This week will focus on the basic understanding of RF principles, including freq
 - Cabling and how physical cables use RF
 - Radio (AM and FM)
   
+Learning Outcomes:  
+- Basic properties of RF
+- How common RF is used in our world
+  
 Lecture on above content, talking specifically about the basics of RF: how it works, images showing how it works, what frequencies are used for different devices (shown above).
 
 Week 1 Assignments:
@@ -42,6 +46,11 @@ This week we can focus on a lot of the Legality surrounding Information Transmis
 - The FTC
 - The CTIA 
 - The TCPA
+
+Learning Outcomes:  
+  
+Week 2 Assignments:  
+
 
 ### Module 3 - Cellular Network Protocols & Vulnerabilities Associated with Cell Phones/Networks
 This week will focus on the specific protocols used in cellular network architectures. We will also look into the evolution of cellular data protocols from 1G to 5G. Then we will look at history of attacks related to SMS and cellular protocols. How have text messaging, cellular protocols, and RF been involved in cyber attacks. We will look into how certain types of attacks work, and ways to protect against them.  
