@@ -53,7 +53,7 @@ Attack/Vulnerabilities:
 We will also look how these protocols directly interact with the RF principles.  
 Week 2 Assignments:  
 - Quiz on differences in cellular protocols  
-- Discussion post (pick a vulnerability/attack and write about it)  
+- Research project, pick an attack/vulnerability and write a 1 page report on how it works, an example of when it was used in the wild, ways to protect against it
 ### Module 3 - Encryption and Authentication 
 This week we will dive into encryption algorithms and cryptographic protocols used to secure cellular communications. We will also touch on how encryption contributes to the Confidentiality and Integrity within cellular networks. The next week we will see how these encryption algorithms are actually put to use in the real world.
 ### Module 4 - Trends in Cellular Communication
