@@ -11,6 +11,13 @@ Cellular Security is a course designed to provide a comprehensive understanding 
 
 ## Official Course Description
 Radio Frequency Security is a five week one credit section of SEC300 that touches on radio frequencies and associated security protocols and principles. This course will dive into the ways radio frequencies affect our daily lives and how common protocols like Wi-Fi, Bluetooth, Cellular, Radio function on a detailed level. Additional emphasis will be put on the security methods that are implemented in different protocols. Students will be able to gain hands-on experience working with RF hardware as well as learning the legal and ethical implications related to RF security.
+## Grade Structure
+| Category | Percent of Grade |
+| ------------- | ------------- |
+| Attendance  | 15%  |
+| Quizzes  | 20%  |
+| Discussion Posts | 30% |
+| Labs | 35% |
 ***
 ### Module 1 - RF and Cellular Basics
 This week will focus on the basic understanding of RF principles, including frequency, wavelength, etc. This will cover the basics on how RF signals are transmitted and received to transfer data. Which frequency ranges are used for what?
