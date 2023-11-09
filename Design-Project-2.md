@@ -29,7 +29,7 @@ Week 1 Assignments:
 - Brief quiz on the RF basics
 - Discussion post
 ### Module 2 - Cellular Network Protocols & Vulnerabilities Associated with Cell Phones/Networks
-This week will focus on the specific protocols used in cellular network architectures. We will also look into the evolution of cellular data protocols from 1G to 5G. Then we will look at history of attacks related to SMS and cellular protocols. How have text messaging, cellular protocols, and RF been involved in cyber attacks. We will look into how certain types of attacks work, and ways to protect against them.
+This week will focus on the specific protocols used in cellular network architectures. We will also look into the evolution of cellular data protocols from 1G to 5G. Then we will look at history of attacks related to SMS and cellular protocols. How have text messaging, cellular protocols, and RF been involved in cyber attacks. We will look into how certain types of attacks work, and ways to protect against them.  
 Cellphone Network Examples:  
 - GSM 
 - CDMA 
