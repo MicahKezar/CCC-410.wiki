@@ -84,7 +84,7 @@ This week we can talk about different RFID protocols. We will look into how the 
 - HID H10301
 - HIDPRox
 
-# Meeting with Prof. Eastman Oct. 30th
+## Meeting with Prof. Eastman Oct. 30th
 We discussed our current status and figured out what the next steps needed to be to be able to get our course approved on time. From this meeting we started working on the following items.
 - Course title
 - Course description
@@ -93,7 +93,7 @@ We discussed our current status and figured out what the next steps needed to be
 - Looked into incorporating a hands-on element to each module
 - Looked into learning outcomes
 
-# Meeting with Prof. Wright Nov. 9th
+## Meeting with Prof. Wright Nov. 9th
 Points to talk about:  
 - Lab ideas
 - Budgeting brain storming
