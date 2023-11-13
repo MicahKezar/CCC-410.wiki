@@ -1,4 +1,4 @@
-# Cellular Security - 1 Credit Course
+# Radio Frequency Security - 1 Credit Course
 ## Class Title
 **Radio Frequency Security**
 ***
