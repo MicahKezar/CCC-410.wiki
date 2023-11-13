@@ -1,6 +1,6 @@
 # Cellular Security - 1 Credit Course
 ## Class Title
-Radio Frequency Security
+**Radio Frequency Security**
 ***
 Our second idea is to build a 1 credit course on cellular security. We want to research the protocols associated with cellular message transmission, the ways in which security has been implemented. We also place a strong emphasis on exploring the ethical dimensions surrounding particular cases related to cellular networks and security. 
 
@@ -92,3 +92,14 @@ We discussed our current status and figured out what the next steps needed to be
 - Course schedule
 - Looked into incorporating a hands-on element to each module
 - Looked into learning outcomes
+
+# Meeting with Prof. Wright Nov. 9th
+Points to talk about:  
+- Lab ideas
+- Budgeting brain storming
+- Finding funding
+  
+Outcomes:  
+- Overall Prof. Wright is very happy with our idea and how it applies to CORE
+- Discussed some solid lab ideas like mapping out RF appliances/IOT devices in the wild
+- Shared scholarships that we can apply for funding for hardware for the course
