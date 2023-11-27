@@ -48,10 +48,13 @@ This week we can focus on a lot of the Legality surrounding Information Transmis
 - The TCPA
 
 Learning Outcomes:  
+- Understand legal implications for improper use of RF
+- Discover governing bodies associated with RF
+- Research one example where RF was used illegally
   
 Week 2 Assignments:  
-
-
+- Discussion post, research one example of a case where RF was used illegally. Write one paragraph about the case and what happened, write another paragraph about the illegal use of RF and what laws were broken
+- Brief quiz on different legal standards and laws relating to RF
 ### Module 3 - Cellular Network Protocols & Vulnerabilities Associated with Cell Phones/Networks
 This week will focus on the specific protocols used in cellular network architectures. We will also look into the evolution of cellular data protocols from 1G to 5G. Then we will look at history of attacks related to SMS and cellular protocols. How have text messaging, cellular protocols, and RF been involved in cyber attacks. We will look into how certain types of attacks work, and ways to protect against them.  
 Cellphone Network Examples:  
