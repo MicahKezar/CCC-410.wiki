@@ -38,7 +38,7 @@ Lecture on above content, talking specifically about the basics of RF: how it wo
 
 Week 1 Assignments:
 - Brief quiz on the RF basics
-- Discussion post
+- Discussion post, find 1 RF device in the wild and take a photo of it and write about what it is, what it uses RF for, and how it works
 
 ### Module 2 - Legal and Ethical Aspects
 This week we can focus on a lot of the Legality surrounding Information Transmission and Reception, Radio Frequency Laws, and the Fourth Amendment. There are various legal standards that you must be compliant with. Examples such as:
