@@ -71,10 +71,10 @@ Attack/Vulnerabilities:
 - Unencrypted SMS eavesdropping
 
 We will also look how these protocols directly interact with the RF principles.  
-Week 2 Assignments:  
+Week 3 Assignments:  
 - Quiz on differences in cellular protocols  
 - Research project, pick an attack/vulnerability and write a 1 page report on how it works, an example of when it was used in the wild, ways to protect against it
-### Module 3 - Encryption and Authentication 
+### Module 4 - Encryption and Authentication 
 This week we will dive into encryption algorithms and cryptographic protocols used to secure cellular communications. We will also touch on how encryption contributes to the Confidentiality and Integrity within cellular networks. The next week we will see how these encryption algorithms are actually put to use in the real world.
 ### Module 4 - Trends in Cellular Communication
 This is a week where we look at how SMS and other cellular protocols are being used in the real world. What are the current trends around SMS? What have tech companies like Apple and Facebook done with iMessage and WhatsApp with their own version of secure messaging.
@@ -82,7 +82,7 @@ This is a week where we look at how SMS and other cellular protocols are being u
 - RCS
 
 Lastly, we can use examples of cases that relate to the Legal issues with Cellular Transmission, such as the case of Edward Snowden. 
-### Module 7 - RFID
+### Module 5 - RFID
 This week we can talk about different RFID protocols. We will look into how the RF in RFID works, and the frequency(s) that RFID use. It will also be interesting to look into the different RFID protocols and the way that they transfer data and store data. Good opportunity to do a demo with RFID cloning (would need permission from the school). Here are some RFID models that we could dive deeper into.
 - HID H10301
 - HIDPRox
