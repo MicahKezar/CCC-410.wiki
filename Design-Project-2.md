@@ -86,6 +86,11 @@ This week we will focus specifically on Radio Transmission and Receiving. How do
 Hardware we currently have / Hardware currently ordered:  
 - LimeSDR Mini
 
+Hardware currently needed:
+
+- RTL-SDR or RTL-SDR w/ Antenna Combo
+https://www.sparkfun.com/products/22957#:~:text=RTL%2DSDR%20works%20hard%20to,SDR%20at%20a%20great%20price.
+
 Learning Outcomes:  
 - Practicing Safe Radio Transmission
 - Learning how to receive Radio frequencies
