@@ -46,7 +46,9 @@ This week we can focus on a lot of the Legality surrounding Information Transmis
 - The FTC
 - The CTIA 
 - The TCPA
-
+  
+Lastly, we can use examples of cases that relate to the Legal issues with Cellular Transmission, such as the case of Edward Snowden.  
+  
 Learning Outcomes:  
 - Understand legal implications for improper use of RF
 - Discover governing bodies associated with RF
@@ -74,14 +76,8 @@ We will also look how these protocols directly interact with the RF principles.
 Week 3 Assignments:  
 - Quiz on differences in cellular protocols  
 - Research project, pick an attack/vulnerability and write a 1 page report on how it works, an example of when it was used in the wild, ways to protect against it
-### Module 4 - Encryption and Authentication 
-This week we will dive into encryption algorithms and cryptographic protocols used to secure cellular communications. We will also touch on how encryption contributes to the Confidentiality and Integrity within cellular networks. The next week we will see how these encryption algorithms are actually put to use in the real world.
-### Module 4 - Trends in Cellular Communication
-This is a week where we look at how SMS and other cellular protocols are being used in the real world. What are the current trends around SMS? What have tech companies like Apple and Facebook done with iMessage and WhatsApp with their own version of secure messaging.
-- iMessage and WhatsApp (and secure messaging apps)
-- RCS
+### Module 4 - 
 
-Lastly, we can use examples of cases that relate to the Legal issues with Cellular Transmission, such as the case of Edward Snowden. 
 ### Module 5 - RFID/NFC
 This week we can talk about different RFID protocols. We will look into how the RF in RFID/NFC works, and the frequency(s) that RFID/NFC use. It will also be interesting to look into the different RFID/NFC protocols and the way that they transfer data and store data. Good opportunity to do a demo with RFID/NFC cloning (would need permission from the school).   
   
