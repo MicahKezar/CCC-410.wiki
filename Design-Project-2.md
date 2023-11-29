@@ -77,12 +77,14 @@ Week 3 Assignments:
 - Quiz on differences in cellular protocols  
 - Research project, pick an attack/vulnerability and write a 1 page report on how it works, an example of when it was used in the wild, ways to protect against it
 ### Module 4 - RX and TX
-This week we will focus specifically on Radio Transmission and Receiving. How does radio transmission work? How do you receive these signals? We will use in-class tools such as the LimeSDR Mini and the RTL-SDR to demonstrate how one can transmit audio, and how one can receive the signal. 
+This week we will focus specifically on Radio Transmission and Receiving. How does radio transmission work? How do you receive these signals? What is the legal frequency range anybody can broadcast in? We will discuss the legal ranges people can transmit, as well as people with HAM licenses can transmit. We will also discuss the frequency ranges that are strictly off limits. 
 
 Hardware we currently have / Hardware currently ordered:
 - LimeSDR Mini
 
 Module 4 Assignments:
+
+We will use in-class tools such as the LimeSDR Mini and the RTL-SDR to demonstrate how one can transmit audio, and how one can receive the signal. 
 
 As the teachers, transmit music with the LimeSDR Mini. 
 
