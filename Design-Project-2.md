@@ -76,7 +76,14 @@ We will also look how these protocols directly interact with the RF principles.
 Week 3 Assignments:  
 - Quiz on differences in cellular protocols  
 - Research project, pick an attack/vulnerability and write a 1 page report on how it works, an example of when it was used in the wild, ways to protect against it
-### Module 4 - 
+### Module 4 - RX and TX
+This week we will focus specifically on Radio Transmission and Receiving. How does radio transmission work? How do you receive these signals? We will use in-class tools such as the LimeSDR Mini and the RTL-SDR to demonstrate how one can transmit audio, and how one can receive the signal. 
+
+Hardware we currently have / Hardware currently ordered:
+- LimeSDR Mini
+
+Module 4 Assignments:
+As the teachers, transmit music with the LimeSDR Mini. As the students, find out how to capture the music being broadcasted with the RTL-SDR receivers. prepare a short write-up demonstrating the transmission capture, and document any problems or issues faced.
 
 ### Module 5 - RFID/NFC
 This week we can talk about different RFID protocols. We will look into how the RF in RFID/NFC works, and the frequency(s) that RFID/NFC use. It will also be interesting to look into the different RFID/NFC protocols and the way that they transfer data and store data. Good opportunity to do a demo with RFID/NFC cloning (would need permission from the school).   
