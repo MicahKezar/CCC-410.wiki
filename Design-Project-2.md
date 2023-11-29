@@ -36,7 +36,7 @@ Learning Outcomes:
   
 Lecture on above content, talking specifically about the basics of RF: how it works, images showing how it works, what frequencies are used for different devices (shown above).
 
-Week 1 Assignments:
+Module 1 Assignments:
 - Brief quiz on the RF basics
 - Discussion post, find 1 RF device in the wild and take a photo of it and write about what it is, what it uses RF for, and how it works
 
@@ -54,7 +54,7 @@ Learning Outcomes:
 - Discover governing bodies associated with RF
 - Research one example where RF was used illegally
   
-Week 2 Assignments:  
+Module 2 Assignments:  
 - Discussion post, research one example of a case where RF was used illegally. Write one paragraph about the case and what happened, write another paragraph about the illegal use of RF and what laws were broken
 - Brief quiz on different legal standards and laws relating to RF
 ### Module 3 - Cellular Network Protocols & Vulnerabilities Associated with Cell Phones/Networks
@@ -73,23 +73,25 @@ Attack/Vulnerabilities:
 - Unencrypted SMS eavesdropping
 
 We will also look how these protocols directly interact with the RF principles.  
-Week 3 Assignments:  
+
+Module 3 Learning Outcomes:  
+- Relate RF understanding and basics to cybersecurity principles
+- Understand how RF contributes to cellular based attacks
+Module 3 Assignments:  
 - Quiz on differences in cellular protocols  
 - Research project, pick an attack/vulnerability and write a 1 page report on how it works, an example of when it was used in the wild, ways to protect against it
 ### Module 4 - RX and TX
 This week we will focus specifically on Radio Transmission and Receiving. How does radio transmission work? How do you receive these signals? What is the legal frequency range anybody can broadcast in? We will discuss the legal ranges people can transmit, as well as people with HAM licenses can transmit. We will also discuss the frequency ranges that are strictly off limits. 
 
-Hardware we currently have / Hardware currently ordered:
+Hardware we currently have / Hardware currently ordered:  
 - LimeSDR Mini
 
-Learning Outcomes:
-
+Learning Outcomes:  
 - Practicing Safe Radio Transmission
 - Learning how to receive Radio frequencies
 - Understanding the legal responsibilities that surround RX and TX
 
-Module 4 Assignments:
-
+Module 4 Assignments:  
 We will use in-class tools such as the LimeSDR Mini and the RTL-SDR to demonstrate how one can transmit audio, and how one can receive the signal. 
 
 * As the teachers, transmit music with the LimeSDR Mini. 
