@@ -88,8 +88,8 @@ Hardware we currently have / Hardware currently ordered:
 
 Hardware currently needed:
 
-- RTL-SDR or RTL-SDR w/ Antenna Combo
-https://www.sparkfun.com/products/22957#:~:text=RTL%2DSDR%20works%20hard%20to,SDR%20at%20a%20great%20price.
+- [RTL-SDR w/ Antenna Combo](https://www.amazon.com/RTL-SDR-Blog-RTL2832U-Software-Defined/dp/B0BMKB3L47/ref=sr_1_3?keywords=RTL%2B-SDR%2B(Dongle)&qid=1701298883&sr=8-3&th=1)
+
 
 Learning Outcomes:  
 - Practicing Safe Radio Transmission
