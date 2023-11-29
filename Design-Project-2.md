@@ -82,11 +82,25 @@ This is a week where we look at how SMS and other cellular protocols are being u
 - RCS
 
 Lastly, we can use examples of cases that relate to the Legal issues with Cellular Transmission, such as the case of Edward Snowden. 
-### Module 5 - RFID
-This week we can talk about different RFID protocols. We will look into how the RF in RFID works, and the frequency(s) that RFID use. It will also be interesting to look into the different RFID protocols and the way that they transfer data and store data. Good opportunity to do a demo with RFID cloning (would need permission from the school). Here are some RFID models that we could dive deeper into.
+### Module 5 - RFID/NFC
+This week we can talk about different RFID protocols. We will look into how the RF in RFID/NFC works, and the frequency(s) that RFID/NFC use. It will also be interesting to look into the different RFID/NFC protocols and the way that they transfer data and store data. Good opportunity to do a demo with RFID/NFC cloning (would need permission from the school).   
+  
+Here are some RFID models that we could dive deeper into:  
 - HID H10301
 - HIDPRox
+  
+Hardware we currently have:
+- Blank writeable/readable RFID cards
+- Proxmark3
+- Flipper Zero
 
+Learning Outcomes:  
+- Writing and reading RFID/NFC
+- The dangers of RFID/NFC and common threats associated
+  
+Module 5 Assignments:
+- Hands on lab with RFID/NFC, write to an NFC tag and receive another students content
+- Brief open answer quiz, one paragraph about the way RFID/NFC can be used maliciously, another paragraph about ways to protect against it
 ## Meeting with Prof. Eastman Oct. 30th
 We discussed our current status and figured out what the next steps needed to be to be able to get our course approved on time. From this meeting we started working on the following items.
 - Course title
