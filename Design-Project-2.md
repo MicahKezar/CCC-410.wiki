@@ -1,6 +1,8 @@
 # Radio Frequency Security - 1 Credit Course
 ## Class Title
 **Radio Frequency Security**
+## Class Syllabus
+Link to our syllabus [here](https://docs.google.com/document/d/1lO4F_VWPH2-NG5U4Y_WkZtfIRQT7xj-1spL4wMCoCtg/edit?usp=sharing)
 ***
 Our second idea is to build a 1 credit course on cellular security. We want to research the protocols associated with cellular message transmission, the ways in which security has been implemented. We also place a strong emphasis on exploring the ethical dimensions surrounding particular cases related to cellular networks and security. 
 
