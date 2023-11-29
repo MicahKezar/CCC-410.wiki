@@ -76,7 +76,7 @@ We will also look how these protocols directly interact with the RF principles.
 
 Module 3 Learning Outcomes:  
 - Relate RF understanding and basics to cybersecurity principles
-- Understand how RF contributes to cellular based attacks
+- Understand how RF contributes to cellular based attacks  
 Module 3 Assignments:  
 - Quiz on differences in cellular protocols  
 - Research project, pick an attack/vulnerability and write a 1 page report on how it works, an example of when it was used in the wild, ways to protect against it
