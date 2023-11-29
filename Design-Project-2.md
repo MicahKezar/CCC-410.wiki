@@ -82,6 +82,12 @@ This week we will focus specifically on Radio Transmission and Receiving. How do
 Hardware we currently have / Hardware currently ordered:
 - LimeSDR Mini
 
+Learning Outcomes:
+
+- Practicing Safe Radio Transmission
+- Learning how to receive Radio frequencies
+- Understanding the legal responsibilities that surround RX and TX
+
 Module 4 Assignments:
 
 We will use in-class tools such as the LimeSDR Mini and the RTL-SDR to demonstrate how one can transmit audio, and how one can receive the signal. 
