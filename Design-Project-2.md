@@ -85,6 +85,7 @@ Hardware we currently have / Hardware currently ordered:
 Module 4 Assignments:
 
 As the teachers, transmit music with the LimeSDR Mini. 
+
 As the students, find out how to capture the music being broadcasted with the RTL-SDR receivers. prepare a short write-up demonstrating the transmission capture, and document any problems or issues faced.
 
 ### Module 5 - RFID/NFC
